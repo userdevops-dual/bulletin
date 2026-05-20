@@ -1,0 +1,23 @@
+{
+  "name": "bulletin-search-service",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@elastic/elasticsearch": "^9.4.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-prom-bundle": "^8.0.0",
+    "kafkajs": "^2.2.4",
+    "prom-client": "^15.1.3",
+    "winston": "^3.19.0"
+  }
+}

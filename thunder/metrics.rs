@@ -1,0 +1,2 @@
+// Stub for metrics.rs
+

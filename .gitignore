@@ -1,0 +1,47 @@
+# Node dependencies
+node_modules/
+package-lock.json (exclude if we want, but generally we want package-lock.json committed. Wait, package-lock.json is useful to commit. Let's keep it.)
+
+# Next.js
+.next/
+out/
+
+# Rust build artifacts
+target/
+
+# Python cache & virtualenvs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+
+# Logs
+*.log
+logs/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+.DS_Store
+Thumbs.db
