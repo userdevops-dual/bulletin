@@ -1,4 +1,4 @@
-# Bulletin For You Feed Algorithm
+# Bulletin AI Newsplatform
 
 This repository contains the core recommendation system powering the "For You" feed on Bulletin. It combines in-network content (from accounts you follow) with out-of-network content (discovered through ML-based retrieval) and ranks everything using a Bulletin-based transformer model.
 
